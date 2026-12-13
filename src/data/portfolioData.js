@@ -13,14 +13,14 @@ export const PROFILE = {
   shortName: "Virat",
   studioTag: "VIRAT.",
   roleLabel: "GRAPHIC DESIGNER & VIDEO EDITOR",
-  experience: "1 YEAR IN DESIGN",
+  experience: "6 MONTHS IN DESIGN",
   phone: "8920603659",
   whatsappNumber: "918920603659",
   email: "thevthakur93@gmail.com",
   headlineLines: ["DESIGNS", "THAT STICK", "& CUTS THAT"],
   scriptWord: "Flow",
   intro:
-    "1 year into graphic design—making posters, ad creatives, and product visuals. Now building my editing reel in Premiere Pro and After Effects.",
+    "6 months into graphic design-making posters, ad creatives, and product visuals. Now building my editing reel in Premiere Pro and After Effects.",
   aboutTitle: "HI, I'M VIRAT.",
   aboutRole: "GRAPHIC DESIGN & VIDEO EDITING",
   aboutText:
