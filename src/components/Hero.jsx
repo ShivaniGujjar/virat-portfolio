@@ -7,11 +7,11 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-[#FFF7F0] pt-6 pb-10 sm:pt-12 sm:pb-20"
+      className="relative overflow-x-clip bg-[#FFF7F0] pt-5 pb-7 sm:pt-12 sm:pb-20"
     >
       <svg
         viewBox="0 0 600 600"
-        className="pointer-events-none absolute -right-28 -top-20 h-[260px] w-[260px] text-[#F9B4C2]/55 sm:-right-24 sm:-top-16 sm:h-[420px] sm:w-[420px] lg:h-[520px] lg:w-[520px]"
+        className="pointer-events-none absolute -right-28 -top-20 h-[220px] w-[220px] text-[#F9B4C2]/55 sm:-right-24 sm:-top-16 sm:h-[420px] sm:w-[420px] lg:h-[520px] lg:w-[520px]"
         fill="currentColor"
         aria-hidden="true"
       >
@@ -19,7 +19,7 @@ export default function Hero() {
       </svg>
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-8">
-        <div className="grid items-center gap-7 sm:gap-10 lg:grid-cols-12">
+        <div className="grid items-center gap-6 sm:gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <h1 className="font-poster-display text-4xl uppercase leading-[0.95] text-[#F05A28] sm:text-6xl md:text-[4.75rem] lg:text-[5.25rem]">
               {PROFILE.headlineLines[0]}
@@ -32,11 +32,11 @@ export default function Hero() {
               </span>
             </h1>
 
-            <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#4B3B35] sm:mt-6 sm:text-base">
+            <p className="mt-3.5 max-w-lg text-sm leading-relaxed text-[#4B3B35] sm:mt-6 sm:text-base">
               {PROFILE.intro}
             </p>
 
-            <div className="mt-5 flex flex-wrap items-center gap-3 sm:mt-7 sm:gap-3.5">
+            <div className="mt-5 flex flex-wrap items-center gap-2.5 sm:mt-7 sm:gap-3.5">
               <a
                 href="#work"
                 className="inline-flex items-center gap-2 rounded-full bg-[#F05A28] px-5 py-2.5 text-xs font-extrabold tracking-wider text-white transition hover:bg-[#231815] sm:px-6 sm:py-3"
@@ -52,8 +52,8 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-sm sm:max-w-md lg:col-span-5 lg:max-w-none">
-            <div className="aspect-[4/4.6] overflow-hidden rounded-3xl border border-[#F05A28]/15 bg-[#FDECE2] shadow-md sm:aspect-[4/4.4] sm:rounded-[2rem]">
+          <div className="relative hidden w-full lg:col-span-5 lg:block">
+            <div className="aspect-[4/4.4] overflow-hidden rounded-[2rem] border border-[#F05A28]/15 bg-[#FDECE2] shadow-md">
               <img
                 src={nikeImg}
                 alt="Featured Nike campaign creative by Virat"
@@ -65,9 +65,10 @@ export default function Hero() {
 
         <div
           id="about"
-          className="mt-10 grid overflow-hidden rounded-3xl border border-[#F05A28]/15 bg-[#FDECE2] sm:mt-20 sm:rounded-[2rem] md:grid-cols-12"
+          className="mt-6 grid overflow-hidden rounded-3xl border border-[#F05A28]/15 bg-[#FDECE2] sm:mt-20 sm:rounded-[2rem] md:grid-cols-12"
         >
-          <div className="aspect-[4/4.3] w-full overflow-hidden md:col-span-4 md:aspect-auto md:h-full">
+          {/* Hidden on mobile, visible on md+ */}
+          <div className="hidden w-full overflow-hidden md:col-span-4 md:block md:h-full">
             <img
               src={burgerImg}
               alt="Food and promo creative by Virat"
@@ -75,22 +76,23 @@ export default function Hero() {
             />
           </div>
 
-          <div className="p-5 sm:p-8 md:col-span-4 lg:p-10">
+          <div className="p-4 sm:p-8 md:col-span-4 lg:p-10">
             <h2 className="font-poster-display text-2xl uppercase text-[#F05A28] sm:text-3xl">
               {PROFILE.aboutTitle}
             </h2>
             <p className="mt-1 text-[11px] font-extrabold tracking-wider text-[#231815]">
               {PROFILE.aboutRole}
             </p>
-            <p className="mt-3 text-xs leading-relaxed text-[#4B3B35] sm:text-sm">
+            <p className="mt-2.5 text-xs leading-relaxed text-[#4B3B35] sm:mt-3 sm:text-sm">
               {PROFILE.aboutText}
             </p>
-            <p className="font-poster-script mt-3 text-xl font-bold text-[#231815] sm:text-2xl">
+            <p className="font-poster-script mt-2.5 text-lg font-bold text-[#231815] sm:mt-3 sm:text-2xl">
               — {PROFILE.shortName}
             </p>
           </div>
 
-          <div className="flex flex-col justify-center px-5 pb-5 sm:px-8 sm:pb-8 md:col-span-4 md:p-8 lg:p-10">
+          {/* Hidden on mobile, visible on md+ */}
+          <div className="hidden flex-col justify-center md:col-span-4 md:flex md:p-8 lg:p-10">
             <div className="flex flex-col justify-center divide-y divide-[#231815]/10 rounded-2xl bg-white/90 px-4 py-1.5">
               {HERO_PILLARS.map((pillar, index) => (
                 <div
